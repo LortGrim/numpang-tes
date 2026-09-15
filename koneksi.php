@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
-$username = "xirpl2-17";
-$password = "0087088926";
-$database = "db_xirpl2-17_1";
+$username = "your_class";
+$password = "nisn";
+$database = "database_name";
 
 $conn = mysqli_connect($host, $username, $password, $database);
 
